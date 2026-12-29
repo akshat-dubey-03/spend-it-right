@@ -1,0 +1,395 @@
+{
+  "split": {
+    "train_rows": 7460,
+    "calibration_rows": 1834,
+    "test_rows": 3182,
+    "train_before": "2018-03-16",
+    "test_from": "2018-04-20"
+  },
+  "prediction": {
+    "test_posts": 3182,
+    "test_creators": 438,
+    "model": {
+      "mae_log10": 0.21210292272589065,
+      "median_abs_pct_error": 33.96414049210368,
+      "within_2x": 76.36706473915777,
+      "rank_correlation": 0.21255425653067195
+    },
+    "baseline_recent_average": {
+      "mae_log10": 0.223158964699719,
+      "median_abs_pct_error": 36.164849100210574,
+      "within_2x": 74.73287240729101,
+      "rank_correlation": 0.18294014325971455
+    },
+    "extra_baseline_recent_median": {
+      "mae_log10": 0.21718461933554123,
+      "median_abs_pct_error": 33.56360039443367,
+      "within_2x": 74.92143306096794
+    },
+    "gain_over_recent_average_95pct": [
+      0.0061147126200981556,
+      0.016139154024017773
+    ],
+    "gain_over_recent_median_95pct": [
+      0.0018567275838568455,
+      0.00829597271471005
+    ],
+    "range": {
+      "target_pct": 80,
+      "coverage_pct": 82.05531112507856,
+      "below_pct": 10.81081081081081,
+      "above_pct": 7.133878064110623,
+      "median_high_over_low": 5.027225117274497
+    },
+    "by_history": {
+      "3-4 earlier posts": {
+        "posts": 219,
+        "coverage_pct": 83.56164383561644,
+        "model_mae_log10": 0.2676799485313753,
+        "recent_average_mae_log10": 0.28027183798371924
+      },
+      "5 or more": {
+        "posts": 2963,
+        "coverage_pct": 81.94397570030375,
+        "model_mae_log10": 0.20799513715336243,
+        "recent_average_mae_log10": 0.2189376622193963
+      }
+    },
+    "by_category": {
+      "Entertainment": {
+        "posts": 1617,
+        "coverage_pct": 83.11688311688312,
+        "model_mae_log10": 0.19570958991608112,
+        "recent_average_mae_log10": 0.20274365017318838
+      },
+      "News & Politics": {
+        "posts": 384,
+        "coverage_pct": 83.59375,
+        "model_mae_log10": 0.22943171088311856,
+        "recent_average_mae_log10": 0.25837234984949037
+      },
+      "Music": {
+        "posts": 277,
+        "coverage_pct": 75.09025270758123,
+        "model_mae_log10": 0.3605151689298116,
+        "recent_average_mae_log10": 0.37565325211187417
+      },
+      "Comedy": {
+        "posts": 247,
+        "coverage_pct": 81.78137651821862,
+        "model_mae_log10": 0.195367362983652,
+        "recent_average_mae_log10": 0.2024353444936722
+      },
+      "Education": {
+        "posts": 161,
+        "coverage_pct": 78.26086956521739,
+        "model_mae_log10": 0.15008008496365935,
+        "recent_average_mae_log10": 0.17193975636246944
+      },
+      "People & Blogs": {
+        "posts": 156,
+        "coverage_pct": 82.05128205128204,
+        "model_mae_log10": 0.19072182159564516,
+        "recent_average_mae_log10": 0.19731876308637147
+      },
+      "Howto & Style": {
+        "posts": 96,
+        "coverage_pct": 83.33333333333334,
+        "model_mae_log10": 0.2084405055437241,
+        "recent_average_mae_log10": 0.22966351428946283
+      },
+      "Film & Animation": {
+        "posts": 72,
+        "coverage_pct": 75.0,
+        "model_mae_log10": 0.3019913213724849,
+        "recent_average_mae_log10": 0.2981062528732635
+      },
+      "Science & Technology": {
+        "posts": 67,
+        "coverage_pct": 82.08955223880598,
+        "model_mae_log10": 0.17819904306383316,
+        "recent_average_mae_log10": 0.17570752235296444
+      },
+      "Sports": {
+        "posts": 44,
+        "coverage_pct": 88.63636363636364,
+        "model_mae_log10": 0.1761987601644415,
+        "recent_average_mae_log10": 0.1967525406578189
+      }
+    }
+  },
+  "plan": [
+    {
+      "budget": 300000,
+      "pricing": "same rate for all",
+      "our_plan": {
+        "creators": 12,
+        "with_later_posts": 6,
+        "spend_counted": 177500,
+        "views": 1840719,
+        "views_per_1000_rupees": 10370.25014084507
+      },
+      "most_followed_proxy": {
+        "creators": 5,
+        "with_later_posts": 2,
+        "spend_counted": 145500,
+        "views": 1757983,
+        "views_per_1000_rupees": 12082.357388316152
+      },
+      "random": {
+        "views_per_1000_rupees": 6478.247119739545,
+        "our_plan_beats_pct": 89.7590361445783
+      }
+    },
+    {
+      "budget": 600000,
+      "pricing": "same rate for all",
+      "our_plan": {
+        "creators": 12,
+        "with_later_posts": 9,
+        "spend_counted": 520500,
+        "views": 4398943,
+        "views_per_1000_rupees": 8451.379634966379
+      },
+      "most_followed_proxy": {
+        "creators": 5,
+        "with_later_posts": 4,
+        "spend_counted": 451000,
+        "views": 1826229,
+        "views_per_1000_rupees": 4049.288248337029
+      },
+      "random": {
+        "views_per_1000_rupees": 6383.17171394497,
+        "our_plan_beats_pct": 80.2
+      }
+    },
+    {
+      "budget": 1000000,
+      "pricing": "same rate for all",
+      "our_plan": {
+        "creators": 12,
+        "with_later_posts": 8,
+        "spend_counted": 855000,
+        "views": 9129819,
+        "views_per_1000_rupees": 10678.150877192982
+      },
+      "most_followed_proxy": {
+        "creators": 5,
+        "with_later_posts": 3,
+        "spend_counted": 731500,
+        "views": 4634670,
+        "views_per_1000_rupees": 6335.8441558441555
+      },
+      "random": {
+        "views_per_1000_rupees": 6341.0257425742575,
+        "our_plan_beats_pct": 91.0
+      }
+    },
+    {
+      "budget": 2000000,
+      "pricing": "same rate for all",
+      "our_plan": {
+        "creators": 12,
+        "with_later_posts": 8,
+        "spend_counted": 1676500,
+        "views": 16790921,
+        "views_per_1000_rupees": 10015.46191470325
+      },
+      "most_followed_proxy": {
+        "creators": 6,
+        "with_later_posts": 4,
+        "spend_counted": 1573500,
+        "views": 9028920,
+        "views_per_1000_rupees": 5738.11248808389
+      },
+      "random": {
+        "views_per_1000_rupees": 6203.943262160634,
+        "our_plan_beats_pct": 88.8
+      }
+    },
+    {
+      "budget": 300000,
+      "pricing": "bigger creators cheaper",
+      "our_plan": {
+        "creators": 12,
+        "with_later_posts": 7,
+        "spend_counted": 223500,
+        "views": 1876195,
+        "views_per_1000_rupees": 8394.610738255034
+      },
+      "most_followed_proxy": {
+        "creators": 4,
+        "with_later_posts": 2,
+        "spend_counted": 149500,
+        "views": 1163994,
+        "views_per_1000_rupees": 7785.913043478261
+      },
+      "random": {
+        "views_per_1000_rupees": 6169.595634854772,
+        "our_plan_beats_pct": 80.60000000000001
+      }
+    },
+    {
+      "budget": 600000,
+      "pricing": "bigger creators cheaper",
+      "our_plan": {
+        "creators": 12,
+        "with_later_posts": 9,
+        "spend_counted": 535500,
+        "views": 6144272,
+        "views_per_1000_rupees": 11473.89822595705
+      },
+      "most_followed_proxy": {
+        "creators": 5,
+        "with_later_posts": 4,
+        "spend_counted": 459500,
+        "views": 3633807,
+        "views_per_1000_rupees": 7908.1762785636565
+      },
+      "random": {
+        "views_per_1000_rupees": 6607.284631125686,
+        "our_plan_beats_pct": 89.2
+      }
+    },
+    {
+      "budget": 1000000,
+      "pricing": "bigger creators cheaper",
+      "our_plan": {
+        "creators": 12,
+        "with_later_posts": 9,
+        "spend_counted": 884500,
+        "views": 9877285,
+        "views_per_1000_rupees": 11167.083663086489
+      },
+      "most_followed_proxy": {
+        "creators": 5,
+        "with_later_posts": 3,
+        "spend_counted": 530500,
+        "views": 2102588,
+        "views_per_1000_rupees": 3963.4081055607917
+      },
+      "random": {
+        "views_per_1000_rupees": 6634.407203267145,
+        "our_plan_beats_pct": 89.0
+      }
+    },
+    {
+      "budget": 2000000,
+      "pricing": "bigger creators cheaper",
+      "our_plan": {
+        "creators": 12,
+        "with_later_posts": 9,
+        "spend_counted": 1886500,
+        "views": 30503221,
+        "views_per_1000_rupees": 16169.213358070501
+      },
+      "most_followed_proxy": {
+        "creators": 6,
+        "with_later_posts": 4,
+        "spend_counted": 1755000,
+        "views": 28678741,
+        "views_per_1000_rupees": 16341.162962962962
+      },
+      "random": {
+        "views_per_1000_rupees": 7036.914979438993,
+        "our_plan_beats_pct": 92.80000000000001
+      }
+    },
+    {
+      "budget": 300000,
+      "pricing": "rates vary by 30%",
+      "our_plan": {
+        "creators": 12,
+        "with_later_posts": 7,
+        "spend_counted": 226500,
+        "views": 1475075,
+        "views_per_1000_rupees": 6512.472847682119
+      },
+      "most_followed_proxy": {
+        "creators": 5,
+        "with_later_posts": 2,
+        "spend_counted": 140000,
+        "views": 1451229,
+        "views_per_1000_rupees": 10365.921428571428
+      },
+      "random": {
+        "views_per_1000_rupees": 7069.887850467289,
+        "our_plan_beats_pct": 40.480961923847694
+      }
+    },
+    {
+      "budget": 600000,
+      "pricing": "rates vary by 30%",
+      "our_plan": {
+        "creators": 12,
+        "with_later_posts": 9,
+        "spend_counted": 459500,
+        "views": 3006686,
+        "views_per_1000_rupees": 6543.387595212187
+      },
+      "most_followed_proxy": {
+        "creators": 6,
+        "with_later_posts": 5,
+        "spend_counted": 595500,
+        "views": 4718225,
+        "views_per_1000_rupees": 7923.13182199832
+      },
+      "random": {
+        "views_per_1000_rupees": 6509.367093070105,
+        "our_plan_beats_pct": 51.4
+      }
+    },
+    {
+      "budget": 1000000,
+      "pricing": "rates vary by 30%",
+      "our_plan": {
+        "creators": 12,
+        "with_later_posts": 6,
+        "spend_counted": 703000,
+        "views": 7451656,
+        "views_per_1000_rupees": 10599.79587482219
+      },
+      "most_followed_proxy": {
+        "creators": 5,
+        "with_later_posts": 3,
+        "spend_counted": 658500,
+        "views": 3911142,
+        "views_per_1000_rupees": 5939.4715261959
+      },
+      "random": {
+        "views_per_1000_rupees": 6718.428128460686,
+        "our_plan_beats_pct": 86.6
+      }
+    },
+    {
+      "budget": 2000000,
+      "pricing": "rates vary by 30%",
+      "our_plan": {
+        "creators": 12,
+        "with_later_posts": 8,
+        "spend_counted": 1726500,
+        "views": 28683478,
+        "views_per_1000_rupees": 16613.65664639444
+      },
+      "most_followed_proxy": {
+        "creators": 6,
+        "with_later_posts": 5,
+        "spend_counted": 1990000,
+        "views": 25927416,
+        "views_per_1000_rupees": 13028.852261306532
+      },
+      "random": {
+        "views_per_1000_rupees": 6311.1718501622,
+        "our_plan_beats_pct": 92.60000000000001
+      }
+    }
+  ],
+  "data": {
+    "source": "Trending YouTube Video Statistics, India, 2017-18 (Kaggle datasnaek/youtube-new, marked CC0; copy from github.com/YuehHanChen/Trending-YouTube-Video-Analysis)",
+    "kind": "trending",
+    "posts": 16305,
+    "creators": 1422,
+    "first": "2017-05-27",
+    "last": "2018-06-13"
+  }
+}

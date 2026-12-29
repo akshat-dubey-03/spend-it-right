@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spend It Right</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Spend It Right</h1>
+    <p id="meta">Loading…</p>
+  </header>
+  <main>
+    <section id="chat" aria-label="Conversation">
+      <div id="log" aria-live="polite"></div>
+      <div id="chips"></div>
+      <form id="form">
+        <label for="text" class="sr">Your message</label>
+        <input id="text" autocomplete="off" maxlength="500" placeholder="Tell me your campaign and budget">
+        <button type="submit">Send</button>
+      </form>
+      <button id="restart" type="button" class="quiet">Start again</button>
+    </section>
+
+    <section id="plan" aria-label="Spending plan">
+      <div id="empty">
+        <h2>Your plan will appear here</h2>
+        <p>Describe the campaign in a sentence. No forms or filters.</p>
+      </div>
+      <div id="filled" hidden>
+        <div id="stats"></div>
+        <ul id="changes"></ul>
+        <table>
+          <thead><tr><th>Creator</th><th>Spend</th><th>Expected views (low, middle, high)</th><th>Why, and what could prove it wrong</th></tr></thead>
+          <tbody id="lines"></tbody>
+        </table>
+        <h3>Given up</h3>
+        <ul id="given"></ul>
+        <div id="actions">
+          <button id="approve" type="button">Approve this plan</button>
+          <button id="download" type="button" hidden>Download CSV</button>
+          <button id="reality" type="button" class="quiet" hidden>Compare with what happened</button>
+        </div>
+        <div id="result"></div>
+      </div>
+    </section>
+  </main>
+  <div id="tip" hidden></div>
+  <script src="app.js"></script>
+</body>
+</html>
